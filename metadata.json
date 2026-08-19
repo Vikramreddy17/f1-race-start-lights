@@ -1,0 +1,6 @@
+{
+  "name": "F1 Race Start Light System",
+  "description": "F1 Race Start Light Prototype Hardware-Software Package with ESP32 C++ firmware, Python Tkinter/Pygame GUI app, and real-time interactive web dashboard & simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
