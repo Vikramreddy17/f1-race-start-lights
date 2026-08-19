@@ -1,6 +1,4 @@
 <div align="center">
-  <img src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" width="100%" alt="F1 Race Start Header" />
-  
   # 🏎️ F1 Race Start Light System
   
   [![Vite](https://img.shields.io/badge/Vite-6.x-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
